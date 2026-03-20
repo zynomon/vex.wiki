@@ -1423,10 +1423,5 @@ QPlainTextEdit {
     background: #1e1e1e;
 }
 ```
- 
 ---
  
-**End of Theming Guide**
- 
-For syntax highlighting customization, see the **Vex Syntax Documentation**.  
-For general Vex usage, see the main **README.md**.
