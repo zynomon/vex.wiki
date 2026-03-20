@@ -16,6 +16,8 @@ So if you see symptoms of the screenshot not being related to you that usually w
 
 ---
 
+<img width="373" height="197" alt="image" src="https://github.com/user-attachments/assets/e82c4406-03a8-4d2d-af3e-65873fc9b347" />
+
 # Table of Contents
 
  
