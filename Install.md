@@ -28,21 +28,20 @@ This is especially common in Chromium-based browsers. Who knows how they verify 
  
 # Table of Contents 
  
-- [Windows](#windows)
-   - [Windows Installer](#windows-installer)
-   - [Windows Zip (7z)](#windows-zstd-7z)
-- [Linux](#linux)
-   - [Debian/Ubuntu/Mint/DEB Based](#debian)
-   - [Fedora/CentOS/RPM Based](#rhel)
-   - [AppImage (GNU/Linux Universal)](#appimage)
-   - [Linux Tarball (GNU/Linux Universal)](#linux-tarball)
-- [BSD](#freebsd)
-   - [FreeBSD](#freebsd)
+- [Windows](#-windows)
+   - [Windows Installer](#-windows-installer)
+   - [Windows Zip (7z)](#-windows-zstd-7z)
+- [Linux](#-linux)
+   - [Debian/Ubuntu/Mint/DEB Based](#-debian)
+   - [Fedora/CentOS/RPM Based](#-rhel)
+   - [AppImage (GNU/Linux Universal)](#-appimage)
+   - [Linux Tarball (GNU/Linux Universal)](#-linux-tarball)
+- [FreeBSD](#-freebsd)
 - [Other OSes](#other-oses)
  
 --- 
  
-# ![Windows](https://custom-icon-badges.demolab.com/badge/-0078D6?style=for-the-badge&logo=windows11&logoColor=white) Windows
+# ![Windows](https://custom-icon-badges.demolab.com/badge/-000000?style=for-the-badge&logo=windows11&logoColor=white) Windows
  
 Windows support for Vex started from version 4.0 onwards. There are two installation options available:
  
@@ -118,7 +117,7 @@ Extract the archive somewhere safe (e.g., `C:\Programs\Vex` or your Desktop).
  
 ---
  
-# ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) Linux
+# ![Linux](https://img.shields.io/badge/-000000?style=for-the-badge&logo=linux&logoColor=black) Linux
  
 Vex has supported Linux from the beginning. It later evolved into a cross-platform text editor.
  
@@ -274,8 +273,8 @@ vex
 **Note:** This is only for GNU/Linux with glibc. For musl or other libc implementations, consider compiling from source or waiting for the next version with more definitive packages.
  
 ---
- 
-# ![FreeBSD](https://img.shields.io/badge/FreeBSD-AB2B28?style=flat-square&logo=freebsd&logoColor=white) FreeBSD
+
+# ![FreeBSD](https://img.shields.io/badge/-6d1b19?style=for-the-badge&logo=freebsd&logoColor=white) FreeBSD
  
 Vex has a compiled package for FreeBSD, but the `.pkg` file is mainly metadata. For a reliable installation, we recommend using the `FreeBSD.tar.zst` archive.
  
