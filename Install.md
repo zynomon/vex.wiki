@@ -42,7 +42,7 @@ This is especially common in Chromium-based browsers. Who knows how they verify 
  
 --- 
  
-# ![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?style=flat-square&logo=windows11&logoColor=white) Windows
+# ![Windows](https://custom-icon-badges.demolab.com/badge/-0078D6?style=for-the-badge&logo=windows11&logoColor=white) Windows
  
 Windows support for Vex started from version 4.0 onwards. There are two installation options available:
  
