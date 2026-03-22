@@ -94,7 +94,7 @@ Press the **Win** key and type "vex". You'll see Vex in your Start menu:
  
 <img width="553" height="211" alt="image" src="https://github.com/user-attachments/assets/9421bc9d-fb4f-4c7d-8830-d3232e6e2ea1" /> 
  
-**Troubleshooting:** If you run into any issues, check the [Known Issues](https://github.com/zynomon/vex/wiki/Known-issues) page.
+**Troubleshooting:** If you run into any issues, check the [Known Issues](https://github.com/zynomon/vex/wiki/Known_issues) page.
  
 ## [![Windows](https://custom-icon-badges.demolab.com/badge/-3C873A?logo=windows11&logoColor=white)](#) Windows Zstd 7z
  
@@ -387,7 +387,7 @@ Or launch it from your application menu.
  
 ## Need Help?
  
-- **Installation Issues:** Check our [Known Issues](https://github.com/zynomon/vex/wiki/Known-issues) page
+- **Installation Issues:** Check our [Known Issues](https://github.com/zynomon/vex/wiki/Known_issues) page
 - **Compilation:** See the [Compile Guide](https://github.com/zynomon/vex/wiki/Compile)
 - **General Help:** Visit the [Wiki](https://github.com/zynomon/vex/wiki)
 - **Report Bugs:** Open an issue on [GitHub](https://github.com/zynomon/vex/issues)
