@@ -11,6 +11,6 @@ Use this wiki to explore the build process, plugin system.
 - [Plugin API](../Plugin)
 - [Syntax System](../Syntax)
 - [Theming Guide](../Theme)
-- [Known Issues](../Known‐issues)
+- [Known Issues](../Known_issues)
 
 <img width="1002" height="732" alt="image" src="https://github.com/user-attachments/assets/c10340fc-4291-4ce5-83d0-87efc1b029a9" />
